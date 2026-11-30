@@ -55,8 +55,19 @@ h3 { font-size: clamp(1.16rem, 3vw, 1.65rem); }
 .topbar a { display: inline-grid; min-height: 52px; place-items: center; text-decoration: none; }
 .topbar nav { display: flex; gap: clamp(.95rem, 3vw, 2rem); font-size: .9rem; }
 .topbar a:hover { color: white; }
-.topbar .monogram { display: inline-flex; gap: .18em; align-items: center; font: 1.45rem Georgia, serif; }
-.monogram span { font-size: .85em; font-style: italic; }
+.topbar .monogram {
+  display: inline-flex;
+  gap: .45rem;
+  align-items: center;
+  padding-block: .2rem;
+  font-size: clamp(.72rem, 2.5vw, 1rem);
+}
+.monogram img { width: auto; height: 54px; }
+.monogram span { white-space: nowrap; }
+
+@media (max-width: 390px) {
+  .monogram span { display: none; }
+}
 
 .opening {
   display: grid;
@@ -326,18 +337,12 @@ form button { margin-top: .8rem; }
   border-left: 3px double #ffc981;
   animation-name: curtain-right;
 }
-.curtains span {
+.curtains img {
   z-index: 1;
-  display: grid;
-  place-items: center;
-  width: 4.5rem;
-  aspect-ratio: 1;
-  border: 3px double #ffd18b;
-  border-radius: 50%;
-  background: #630e22;
-  color: #ffd79b;
-  font: italic 1.2rem Georgia, serif;
-  animation: seal 1s ease-in both;
+  width: auto;
+  height: clamp(122px, 26vw, 175px);
+  filter: drop-shadow(0 4px 12px #260411a0);
+  animation: seal 1.25s ease-in both;
 }
 .opening-frame::before {
   position: absolute;

@@ -14,7 +14,7 @@ rsvpForm.addEventListener('submit', (event) => {
 
   const phone = details.get('phone').trim();
   const message = [
-    'નમસ્તે! પાર્થ અને જીજ્ઞાશાના લગ્નનું આમંત્રણ આપવા બદલ આભાર.',
+    'નમસ્તે! જીજ્ઞાશા અને પાર્થના લગ્નનું આમંત્રણ આપવા બદલ આભાર.',
     `નામ: ${name}`,
     `કુલ સભ્યો: ${details.get('count')}`,
   ];
